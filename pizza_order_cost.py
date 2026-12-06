@@ -30,7 +30,7 @@ pizza_toppings = int(input("How many toppings do you want? "))
 distance_miles = float(input("How many miles away? "))
 
 
-# Calculate the pizza cost based on the size
+# calculate the pizza cost based on the size
 if pizza_size == "small":
     pizza_cost = 8
 elif pizza_size == "large":
@@ -41,16 +41,16 @@ elif pizza_size == "large":
 toppings_cost = pizza_toppings * 1
 
 
-# Calculate the delivery cost
+# calculate the delivery cost
 if distance_miles <= 5:
     delivery_cost = 2
 elif distance_miles > 5:
     delivery_cost = 2 + (distance_miles - 5) * 1
 
 
-# Calculate the total cost
+# calculate the total cost
 total_cost = pizza_cost + toppings_cost + delivery_cost
 
 
-# Display the total cost using an f-string
+# display the total cost using an f-string
 print(f"The total cost of your pizza order is: ${total_cost:.2f}")
